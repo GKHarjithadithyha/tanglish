@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Tamil to Tanglish Converter - Flashy Revamp</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#FF3366",
+                        "secondary": "#6C63FF",
+                        "accent": "#FFC107",
+                        "background-light": "#f8f9fa",
+                        "background-dark": "#0f172a",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "body": ["Space Grotesk", "sans-serif"]
+                    },
+                    backgroundImage: {
+                        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+                        'mesh': "url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNTAiIGN5PSI1MCIgcj0iNDAiIGZpbGw9InJnYmEoMjU1LCAwLCAxNTAsIDAuMSkiIGJsdXI9IjEwIi8+PC9zdmc+')",
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            background-color: #f3f0ff;
+            background-image:
+                radial-gradient(at 0% 0%, hsla(253, 16%, 7%, 1) 0, transparent 50%),
+                radial-gradient(at 50% 0%, hsla(225, 39%, 30%, 1) 0, transparent 50%),
+                radial-gradient(at 100% 0%, hsla(339, 49%, 30%, 1) 0, transparent 50%);
+            min-height: 100vh;
+        }
+
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+
+        .dark .glass-panel {
+            background: rgba(17, 25, 40, 0.75);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #FF3366 0%, #6C63FF 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .funky-shadow {
+            box-shadow: 8px 8px 0px 0px rgba(108, 99, 255, 0.2);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-gradient-to-br from-indigo-50 via-purple-50 to-pink-50 dark:from-slate-900 dark:via-slate-800 dark:to-indigo-950 text-slate-800 dark:text-slate-100 font-display transition-colors duration-300">
+    <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+        <div class="fixed top-0 left-0 w-full h-full overflow-hidden -z-10 pointer-events-none">
+            <div
+                class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-purple-400/30 rounded-full blur-3xl mix-blend-multiply filter opacity-70 animate-blob">
+            </div>
+            <div
+                class="absolute top-[-10%] right-[-10%] w-[40%] h-[40%] bg-pink-400/30 rounded-full blur-3xl mix-blend-multiply filter opacity-70 animate-blob animation-delay-2000">
+            </div>
+            <div
+                class="absolute -bottom-32 left-20 w-[40%] h-[40%] bg-indigo-400/30 rounded-full blur-3xl mix-blend-multiply filter opacity-70 animate-blob animation-delay-4000">
+            </div>
+        </div>
+
+        <header class="sticky top-0 z-50 glass-panel shadow-sm">
+            <div class="w-full max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div
+                        class="flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-primary to-secondary text-white shadow-lg transform rotate-3 hover:rotate-0 transition-transform duration-300">
+                        <span class="material-symbols-outlined font-bold" style="font-size: 28px;">translate</span>
+                    </div>
+                    <div>
+                        <h2 class="text-2xl font-bold leading-none tracking-tight">
+                            <span class="text-slate-800 dark:text-white">Tamil</span><span
+                                class="text-primary mx-1">2</span><span class="gradient-text">Tanglish</span>
+                        </h2>
+                        <span class="text-xs font-medium text-slate-500 uppercase tracking-widest">Converter</span>
+                    </div>
+                </div>
+                <div class="flex gap-3">
+                    <button
+                        class="flex items-center justify-center rounded-xl h-10 w-10 bg-white dark:bg-slate-700 text-slate-600 dark:text-slate-200 hover:text-primary dark:hover:text-primary shadow-sm hover:shadow-md transition-all border border-slate-200 dark:border-slate-600">
+                        <span class="material-symbols-outlined">light_mode</span>
+                    </button>
+                    <button
+                        class="hidden md:flex items-center justify-center px-4 h-10 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-bold text-sm shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all">
+                        GitHub
+                    </button>
+                </div>
+            </div>
+            <div
+                class="h-1 w-full bg-gradient-to-r from-pink-500 via-red-500 via-yellow-500 via-green-500 via-blue-500 via-indigo-500 to-purple-500">
+            </div>
+        </header>
+
+        <main class="flex flex-1 flex-col items-center justify-start py-8 px-4 md:px-8 lg:px-12">
+            <div class="w-full max-w-6xl flex flex-col gap-8">
+                <div class="flex flex-col md:flex-row justify-between items-end gap-6 pb-2">
+                    <div class="relative">
+                        <h1
+                            class="text-4xl md:text-6xl font-black leading-tight tracking-tight text-slate-900 dark:text-white mb-2">
+                            Type in <span
+                                class="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-pink-600">Tamil.</span><br />
+                            Get <span
+                                class="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-teal-400">Tanglish.</span>
+                        </h1>
+                        <p class="text-slate-600 dark:text-slate-300 text-lg font-medium max-w-lg">
+                            Instant, phonetic transliteration. Just start typing and watch the magic happen.
+                        </p>
+                    </div>
+                    <div class="flex gap-4 w-full md:w-auto">
+                        <button
+                            class="flex-1 md:flex-none flex items-center justify-center gap-2 px-6 py-3 rounded-2xl bg-white dark:bg-slate-800 border-2 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 font-bold hover:border-primary dark:hover:border-primary hover:text-primary dark:hover:text-primary transition-all shadow-sm">
+                            <span class="material-symbols-outlined">history</span>
+                            History
+                        </button>
+                    </div>
+                </div>
+
+                <div class="relative group">
+                    <div
+                        class="absolute -inset-1 bg-gradient-to-r from-pink-600 to-purple-600 rounded-[1.5rem] blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200">
+                    </div>
+                    <div
+                        class="relative grid grid-cols-1 lg:grid-cols-2 gap-0 lg:gap-1 bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-2xl border border-slate-200 dark:border-slate-700">
+
+                        <!-- Input Section -->
+                        <div class="flex flex-col h-[500px] bg-white dark:bg-slate-900/50 p-1">
+                            <div
+                                class="flex items-center justify-between px-6 py-4 bg-slate-50/80 dark:bg-slate-800/80 rounded-t-xl lg:rounded-tl-xl lg:rounded-tr-none">
+                                <div class="flex items-center gap-2">
+                                    <div class="w-2 h-2 rounded-full bg-red-500"></div>
+                                    <div class="w-2 h-2 rounded-full bg-yellow-500"></div>
+                                    <div class="w-2 h-2 rounded-full bg-green-500"></div>
+                                    <span class="ml-2 font-bold text-sm uppercase tracking-wider text-slate-500">Input
+                                        (Tamil)</span>
+                                </div>
+                                <div class="flex gap-1">
+                                    <button
+                                        class="p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-500 transition-colors"
+                                        title="Paste">
+                                        <span class="material-symbols-outlined text-[20px]">content_paste</span>
+                                    </button>
+                                    <button
+                                        class="p-2 rounded-lg hover:bg-red-100 hover:text-red-500 dark:hover:bg-red-900/30 text-slate-500 transition-colors"
+                                        title="Clear">
+                                        <span class="material-symbols-outlined text-[20px]">delete</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="flex-1 relative bg-white dark:bg-slate-900">
+                                <textarea id="tamilInput"
+                                    class="w-full h-full p-6 text-xl lg:text-2xl bg-transparent border-none resize-none focus:ring-0 text-slate-800 dark:text-slate-100 placeholder:text-slate-300 dark:placeholder:text-slate-600 leading-relaxed font-medium"
+                                    placeholder="வணக்கம் நண்பா..."></textarea>
+                                <div
+                                    class="absolute bottom-4 right-4 text-xs font-mono font-bold text-slate-300 dark:text-slate-600 bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded">
+                                    0 / 5000</div>
+                            </div>
+                        </div>
+
+                        <!-- Directional Arrow -->
+                        <div
+                            class="hidden lg:flex absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 z-10">
+                            <button
+                                class="flex items-center justify-center h-14 w-14 rounded-full bg-gradient-to-r from-primary to-secondary text-white shadow-xl hover:shadow-primary/50 hover:scale-110 active:scale-95 transition-all duration-300 border-4 border-white dark:border-slate-800">
+                                <span class="material-symbols-outlined text-3xl animate-pulse">arrow_forward</span>
+                            </button>
+                        </div>
+
+                        <!-- Mobile Convert Button -->
+                        <div
+                            class="lg:hidden flex justify-center py-4 bg-slate-50 dark:bg-slate-800 border-y border-slate-200 dark:border-slate-700">
+                            <button id="convertBtn"
+                                class="flex items-center gap-2 px-8 py-3 rounded-full bg-gradient-to-r from-primary to-secondary text-white font-bold shadow-lg hover:shadow-xl active:scale-95 transition-all">
+                                <span>Convert</span>
+                                <span class="material-symbols-outlined">arrow_downward</span>
+                            </button>
+                        </div>
+
+                        <!-- Output Section -->
+                        <div class="flex flex-col h-[500px] bg-slate-50 dark:bg-slate-900/80 p-1">
+                            <div
+                                class="flex items-center justify-between px-6 py-4 bg-slate-100/80 dark:bg-slate-800/80 rounded-t-none lg:rounded-tr-xl">
+                                <span
+                                    class="font-bold text-sm uppercase tracking-wider text-secondary flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-sm">auto_awesome</span>
+                                    Output (Tanglish)
+                                </span>
+                                <div class="flex gap-1">
+                                    <button
+                                        class="p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-500 transition-colors"
+                                        title="Copy">
+                                        <span class="material-symbols-outlined text-[20px]">content_copy</span>
+                                    </button>
+                                    <button
+                                        class="p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-500 transition-colors"
+                                        title="Share">
+                                        <span class="material-symbols-outlined text-[20px]">share</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="flex-1 p-6 relative bg-slate-50 dark:bg-slate-900/30">
+                                <textarea id="tanglishOutput"
+                                    class="w-full h-full text-xl lg:text-2xl bg-transparent border-none resize-none focus:ring-0 text-secondary dark:text-indigo-300 leading-relaxed font-medium cursor-text"
+                                    placeholder="Vanakkam nanba..." readonly=""></textarea>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-4">
+                    <div
+                        class="group p-6 rounded-2xl bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.12)] transition-all hover:-translate-y-1">
+                        <div
+                            class="size-12 rounded-xl bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined text-3xl">bolt</span>
+                        </div>
+                        <h3 class="font-bold text-lg dark:text-white mb-2">Lightning Fast</h3>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+                            No delay. Type and see the result instantly. Powered by optimized JS engines.
+                        </p>
+                    </div>
+                    <div
+                        class="group p-6 rounded-2xl bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.12)] transition-all hover:-translate-y-1">
+                        <div
+                            class="size-12 rounded-xl bg-purple-100 dark:bg-purple-900/30 text-purple-600 dark:text-purple-400 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined text-3xl">psychology</span>
+                        </div>
+                        <h3 class="font-bold text-lg dark:text-white mb-2">Smart Phonetics</h3>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+                            Our algorithm understands context, delivering the most natural sounding Tanglish.
+                        </p>
+                    </div>
+                    <div
+                        class="group p-6 rounded-2xl bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.12)] transition-all hover:-translate-y-1">
+                        <div
+                            class="size-12 rounded-xl bg-teal-100 dark:bg-teal-900/30 text-teal-600 dark:text-teal-400 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined text-3xl">encrypted</span>
+                        </div>
+                        <h3 class="font-bold text-lg dark:text-white mb-2">100% Private</h3>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+                            Your keystrokes never leave your browser. Translation happens client-side.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer
+            class="relative py-8 mt-auto border-t border-slate-200 dark:border-slate-800 bg-white/50 dark:bg-slate-900/50 backdrop-blur-sm">
+            <div class="w-full max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm font-medium text-slate-500 dark:text-slate-400">
+                    © 2025 <span class="text-primary font-bold">Tamil2Tanglish</span>. Made with ❤️ for Tamil.
+                </p>
+                <div class="flex gap-6">
+                    <a class="text-sm font-bold text-slate-400 hover:text-primary transition-colors"
+                        href="privacy.html">Privacy</a>
+                    <a class="text-sm font-bold text-slate-400 hover:text-primary transition-colors"
+                        href="terms.html">Terms</a>
+                    <a class="text-sm font-bold text-slate-400 hover:text-primary transition-colors"
+                        href="contact.html">Contact</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <script src="js/converter.js"></script>
+</body>
+
+</html>
